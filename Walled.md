@@ -1,1 +1,2 @@
 The "Walled" starting position, gaining it's name from how it looks, is a Full-Eco starting position, allowing you to gain money quick. You build out a wall of pawns, then move them diagonally so each and every one defends each other. If all of them make it to the other side, the bonus pts can give you up to 10pts, and if you also win, a whopping 20pts can be gained in one round. High risk - High reward.
+<img width="612" height="100" alt="image" src="https://github.com/user-attachments/assets/4711b430-c009-4d1a-b7cd-5a1dcef31165" />
